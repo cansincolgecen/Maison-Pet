@@ -1,0 +1,6 @@
+{
+  "name": "Maison Pet Veteriner Kliniği",
+  "description": "Foça'da Evinizin Sıcaklığında 7/24 Veteriner Hekimlik ve Acil Bakım.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
